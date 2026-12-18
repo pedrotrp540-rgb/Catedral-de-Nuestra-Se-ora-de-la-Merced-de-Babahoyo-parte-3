@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitud de fe de bautismo Catedral de Babahoyo</title>
+    <meta name="description" content="Formulario para solicitar la fe de bautismo en la Catedral Nuestra Señora de la Merced, Babahoyo.">
+    <link rel="icon" href="https://scontent.fgye7-1.fna.fbcdn.net/v/t39.30808-6/904070344_1435035058741780_4065350533649500463_n.avif?stp=dst-jpg_tt6&cstp=mx320x320&ctp=s320x320&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=6aRZmz9ciI4Q7kNvwEmuNAe&_nc_oc=AdonPVi6osmHOJWTfWuaz5VNo5Sf-LU6xQ7m7iOsUWwXdP5WvTPHm0U7z7lucbpJVMo&_nc_zt=23&_nc_ht=scontent.fgye7-1.fna&_nc_gid=pqhPoxNXNQogBxhRjWDtQQ&_nc_ss=7b389&oh=00_AQW1WdnqqoAjU7K3_JB_uJXgZCS-hElhRj31ruXN5ucLlw&oe=6B2A9588">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <a href="#contenido">Saltar al formulario</a>
+
+    <header>
+        <p>Catedral de Nuestra Señora de la Merced, Babahoyo</p>
+
+        <nav aria-label="Principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="index.html#horarios">Horarios</a></li>
+                <li><a href="index.html#ubicacion">Ubicación</a></li>
+                <li><a href="tramite.html" aria-current="page">Solicitar fe de bautismo</a></li>
+            </ul>
+        </nav>
+
+        <search>
+            <form method="get">
+                <p>
+                    <label for="buscar">Buscar en el sitio</label>
+                    <input type="search" id="buscar" name="q" placeholder="Ejemplo: horario de misa" autocomplete="off">
+                    <button type="submit">Buscar</button>
+                </p>
+            </form>
+        </search>
+    </header>
+
+    <main id="contenido">
+        <h1>Solicitud de fe de bautismo</h1>
+
+        <section aria-labelledby="antes-de-empezar">
+            <h2 id="antes-de-empezar">Antes de empezar</h2>
+            <p>
+                Este formulario toma unos 5 minutos. Los campos marcados con <strong>(obligatorio)</strong> deben llenarse;
+                los demás nos ayudan, pero puede dejarlos vacíos. Su solicitud se retira en secretaría, de lunes a viernes,
+                con una <strong>copia de su cédula</strong>.
+            </p>
+        </section>
+
+        <section aria-labelledby="formulario">
+            <h2 id="formulario">Formulario</h2>
+
+            <form method="post">
+
+                <fieldset>
+                    <legend>1. Sus datos (quien solicita)</legend>
+
+                    <p>
+                        <label for="nombre-solicitante">Su nombre y apellido completos (obligatorio)</label><br>
+                        <input type="text" id="nombre-solicitante" name="nombre_solicitante"
+                            required minlength="5" maxlength="80"
+                            autocomplete="name"
+                            title="Escriba su nombre y su apellido. Ejemplo: María Pérez">
+                    </p>
+
+                    <p>
+                        <label for="cedula">Número de cédula (obligatorio)</label><br>
+                        <input type="text" id="cedula" name="cedula"
+                            required minlength="10" maxlength="10"
+                            pattern="[0-9]{10}"
+                            inputmode="numeric"
+                            autocomplete="off"
+                            aria-describedby="ayuda-cedula"
+                            title="La cédula debe tener exactamente 10 números, sin espacios ni guiones. Ejemplo: 1203456789">
+                        <br><small id="ayuda-cedula">10 números seguidos, sin espacios ni guiones. Ejemplo: 1203456789</small>
+                    </p>
+
+                    <p>
+                        <label for="celular">Número de celular (obligatorio)</label><br>
+                        <input type="tel" id="celular" name="celular"
+                            required minlength="10" maxlength="10"
+                            pattern="09[0-9]{8}"
+                            inputmode="tel"
+                            autocomplete="tel"
+                            aria-describedby="ayuda-celular"
+                            title="El celular debe tener 10 números y empezar con 09. Ejemplo: 0991234567">
+                        <br><small id="ayuda-celular">10 números, empieza con 09. Ejemplo: 0991234567</small>
+                    </p>
+
+                    <p>
+                        <label for="correo">Correo electrónico (opcional)</label><br>
+                        <input type="email" id="correo" name="correo"
+                            maxlength="100"
+                            inputmode="email"
+                            autocomplete="email"
+                            aria-describedby="ayuda-correo"
+                            title="Escriba su correo con @. Ejemplo: nombre@gmail.com">
+                        <br><small id="ayuda-correo">Solo si desea que le avisemos por correo. Ejemplo: nombre@gmail.com</small>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>2. Datos de la persona bautizada</legend>
+
+                    <fieldset>
+                        <legend>¿Quién es la persona bautizada? (obligatorio)</legend>
+                        <p>
+                            <input type="radio" id="rel-yo" name="relacion" value="yo-mismo" required>
+                            <label for="rel-yo">Soy yo mismo(a)</label>
+                        </p>
+                        <p>
+                            <input type="radio" id="rel-hijo" name="relacion" value="hijo-a">
+                            <label for="rel-hijo">Mi hijo o hija</label>
+                        </p>
+                        <p>
+                            <input type="radio" id="rel-familiar" name="relacion" value="otro-familiar">
+                            <label for="rel-familiar">Otro familiar</label>
+                        </p>
+                    </fieldset>
+
+                    <p>
+                        <label for="nombres-bautizado">Nombres de la persona bautizada (obligatorio)</label><br>
+                        <input type="text" id="nombres-bautizado" name="nombres_bautizado"
+                            required minlength="2" maxlength="60"
+                            autocomplete="off"
+                            title="Escriba los nombres tal como constan en el bautizo. Ejemplo: José Luis">
+                    </p>
+
+                    <p>
+                        <label for="apellidos-bautizado">Apellidos de la persona bautizada (obligatorio)</label><br>
+                        <input type="text" id="apellidos-bautizado" name="apellidos_bautizado"
+                            required minlength="2" maxlength="60"
+                            autocomplete="off"
+                            title="Escriba los apellidos tal como constan en el bautizo. Ejemplo: Pérez Zambrano">
+                    </p>
+
+                    <p>
+                        <label for="nacimiento">Fecha de nacimiento de la persona bautizada (obligatorio)</label><br>
+                        <input type="date" id="nacimiento" name="fecha_nacimiento"
+                            required min="1900-01-01" max="2026-12-04"
+                            autocomplete="off"
+                            title="Elija una fecha de nacimiento que no sea futura">
+                    </p>
+
+                    <p>
+                        <label for="anio-bautizo">Año aproximado del bautizo (opcional)</label><br>
+                        <input type="number" id="anio-bautizo" name="anio_bautizo"
+                            min="1900" max="2026" step="1"
+                            inputmode="numeric"
+                            autocomplete="off"
+                            aria-describedby="ayuda-anio"
+                            title="Escriba un año de 4 números entre 1900 y 2026. Ejemplo: 1985">
+                        <br><small id="ayuda-anio">Si no lo recuerda, déjelo vacío. Ejemplo: 1985</small>
+                    </p>
+
+                    <p>
+                        <label for="padres">Nombre de la madre o del padre (opcional)</label><br>
+                        <input type="text" id="padres" name="nombre_padre_madre"
+                            maxlength="80"
+                            autocomplete="off"
+                            aria-describedby="ayuda-padres">
+                        <br><small id="ayuda-padres">Ayuda a encontrar la partida en el libro de registros.</small>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>3. Detalles de la solicitud</legend>
+
+                    <p>
+                        <label for="motivo">¿Para qué necesita la fe de bautismo? (obligatorio)</label><br>
+                        <select id="motivo" name="motivo" required>
+                            <option value="" selected>Elija una opción</option>
+                            <option value="matrimonio">Para un matrimonio</option>
+                            <option value="confirmacion">Para una confirmación</option>
+                            <option value="tramite-personal">Para un trámite personal</option>
+                            <option value="otro">Otro motivo</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="copias">Cantidad de copias (obligatorio)</label><br>
+                        <input type="number" id="copias" name="copias"
+                            required min="1" max="5" step="1" value="1"
+                            inputmode="numeric"
+                            title="Escriba un número del 1 al 5">
+                    </p>
+
+                    <p>
+                        <label for="fecha-retiro">Fecha en que pasará a retirarla (obligatorio)</label><br>
+                        <input type="date" id="fecha-retiro" name="fecha_retiro"
+                            required min="2026-12-07" max="2027-03-31"
+                            aria-describedby="ayuda-retiro"
+                            title="Elija una fecha desde el 7 de diciembre de 2026">
+                        <br><small id="ayuda-retiro">Elija un día de lunes a viernes: la secretaría no atiende fines de semana.</small>
+                    </p>
+
+                    <fieldset>
+                        <legend>¿Cómo desea que le avisemos cuando esté lista? (opcional)</legend>
+                        <p>
+                            <input type="checkbox" id="aviso-sms" name="aviso" value="mensaje-celular">
+                            <label for="aviso-sms">Con un mensaje al celular</label>
+                        </p>
+                        <p>
+                            <input type="checkbox" id="aviso-correo" name="aviso" value="correo">
+                            <label for="aviso-correo">Con un correo electrónico</label>
+                        </p>
+                    </fieldset>
+
+                    <p>
+                        <label for="observaciones">¿Quiere agregar algo más? (opcional)</label><br>
+                        <textarea id="observaciones" name="observaciones" rows="4" cols="40"
+                            maxlength="300"
+                            aria-describedby="ayuda-obs"></textarea>
+                        <br><small id="ayuda-obs">Máximo 300 letras. Ejemplo: fui bautizado en otra parroquia.</small>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>4. Autorización para el uso de sus datos</legend>
+                    <p>
+                        <input type="checkbox" id="consentimiento" name="consentimiento" value="si" required>
+                        <label for="consentimiento">
+                            (obligatorio) Autorizo a la Catedral Nuestra Señora de la Merced a usar mis datos personales
+                            solo para buscar y emitir el certificado que solicito y para comunicarse conmigo sobre este trámite,
+                            conforme a la Ley Orgánica de Protección de Datos Personales del Ecuador.
+                            Sé que puedo pedir en secretaría ver, corregir o eliminar mis datos.
+                        </label>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <button type="submit" class="btn-principal">Enviar solicitud</button>
+                </p>
+            </form>
+        </section>
+
+        <aside aria-labelledby="ayuda-tramite">
+            <h2 id="ayuda-tramite">Necesita ayuda?</h2>
+            <p>
+                Puede llamar a la secretaría al
+                <a href="tel:+59352730032">(05) 273-0032</a>,
+                de lunes a viernes, de 08:30 a 12:30 y de 14:30 a 17:30.
+            </p>
+        </aside>
+    </main>
+
+    <footer>
+        <h2>Contacto</h2>
+        <address>
+            Catedral Nuestra Señora de la Merced, frente al Parque 24 de Mayo, Babahoyo, Los Ríos, Ecuador.<br>
+            Teléfono de secretaría:
+            <a href="tel:+59352730032">Llamar al (05) 273-0032</a>
+        </address>
+        <p>Última actualización: <time datetime="2026-12-04">4 de diciembre de 2026</time></p>
+    </footer>
+</body>
+</html>
